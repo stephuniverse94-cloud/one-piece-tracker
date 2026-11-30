@@ -1,9 +1,8 @@
 {
   "alerted": {
-    "intertoys|booster_pack|OP-18": 6.99
+    "aition|double_pack|Vol. 3": 14.99
   },
   "sold_out": [
-    "PocketGames",
     "OPTCG",
     "Outpost Brussels",
     "TCG Ground",
@@ -195,25 +194,25 @@
     "booster_pack|OP-18": 6.99
   },
   "failures": {
-    "intertoys": 0,
-    "dracoon": 13,
-    "catchyourcards": 14,
-    "pocketgames": 0,
-    "spellenvariant": 122,
+    "intertoys": 1,
+    "dracoon": 14,
+    "catchyourcards": 15,
+    "pocketgames": 1,
+    "spellenvariant": 123,
     "rarecards": 0,
     "optcg": 0,
-    "tf-robots": 1037,
+    "tf-robots": 1038,
     "speelkaartenwinkel": 0,
-    "gamemania": 1037,
+    "gamemania": 1038,
     "outpostbrussels": 0,
     "gamelootz": 0,
-    "aition": 1,
+    "aition": 0,
     "cardgameshop": 0,
-    "tcgstore": 42,
-    "vinticards": 159,
+    "tcgstore": 43,
+    "vinticards": 160,
     "maximus": 0,
     "tspelgeweld": 0,
-    "startspeler": 860,
+    "startspeler": 861,
     "tcg-ground": 0,
     "tcgreus": 0,
     "premiumcardsupply": 0
