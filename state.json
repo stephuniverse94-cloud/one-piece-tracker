@@ -1,7 +1,6 @@
 {
   "alerted": {
-    "intertoys|booster_pack|OP-18": 6.99,
-    "aition|double_pack|Vol. 3": 14.99
+    "intertoys|booster_pack|OP-18": 6.99
   },
   "sold_out": [
     "PocketGames",
@@ -197,24 +196,24 @@
   },
   "failures": {
     "intertoys": 0,
-    "dracoon": 12,
-    "catchyourcards": 13,
+    "dracoon": 13,
+    "catchyourcards": 14,
     "pocketgames": 0,
-    "spellenvariant": 121,
+    "spellenvariant": 122,
     "rarecards": 0,
     "optcg": 0,
-    "tf-robots": 1036,
+    "tf-robots": 1037,
     "speelkaartenwinkel": 0,
-    "gamemania": 1036,
+    "gamemania": 1037,
     "outpostbrussels": 0,
     "gamelootz": 0,
-    "aition": 0,
+    "aition": 1,
     "cardgameshop": 0,
-    "tcgstore": 41,
-    "vinticards": 158,
+    "tcgstore": 42,
+    "vinticards": 159,
     "maximus": 0,
     "tspelgeweld": 0,
-    "startspeler": 859,
+    "startspeler": 860,
     "tcg-ground": 0,
     "tcgreus": 0,
     "premiumcardsupply": 0
