@@ -1,6 +1,9 @@
 {
   "alerted": {
-    "aition|double_pack|Vol. 3": 14.99
+    "aition|double_pack|Vol. 3": 14.99,
+    "catchyourcards|booster_box|OP-12": 119.95,
+    "catchyourcards|double_pack|Vol. 4": 12.95,
+    "catchyourcards|double_pack|Vol. 8": 11.95
   },
   "sold_out": [
     "OPTCG",
@@ -145,7 +148,7 @@
     "catchyourcards|booster_box|OP-17": true,
     "catchyourcards|booster_box|OP-14": true,
     "catchyourcards|booster_box|OP-12": true,
-    "catchyourcards|double_pack|Vol. 9": false,
+    "catchyourcards|double_pack|Vol. 9": true,
     "catchyourcards|booster_box|EB-01": true,
     "tcg-ground|booster_box|OP-18": false,
     "tcgstore|booster_box|OP-19": false,
@@ -195,25 +198,25 @@
     "booster_pack|OP-18": 6.99
   },
   "failures": {
-    "intertoys": 28,
-    "dracoon": 22,
-    "catchyourcards": 20,
-    "pocketgames": 28,
+    "intertoys": 29,
+    "dracoon": 23,
+    "catchyourcards": 0,
+    "pocketgames": 29,
     "spellenvariant": 0,
     "rarecards": 0,
     "optcg": 0,
-    "tf-robots": 1065,
-    "speelkaartenwinkel": 0,
-    "gamemania": 1065,
+    "tf-robots": 1066,
+    "speelkaartenwinkel": 1,
+    "gamemania": 1066,
     "outpostbrussels": 0,
     "gamelootz": 0,
     "aition": 0,
-    "cardgameshop": 7,
-    "tcgstore": 70,
+    "cardgameshop": 8,
+    "tcgstore": 71,
     "vinticards": 0,
     "maximus": 0,
     "tspelgeweld": 0,
-    "startspeler": 888,
+    "startspeler": 889,
     "tcg-ground": 0,
     "tcgreus": 0,
     "premiumcardsupply": 0
