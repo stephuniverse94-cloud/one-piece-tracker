@@ -1,7 +1,5 @@
 {
-  "alerted": {
-    "aition|double_pack|Vol. 3": 14.99
-  },
+  "alerted": {},
   "sold_out": [
     "OPTCG",
     "Outpost Brussels",
@@ -197,25 +195,25 @@
     "booster_pack|OP-18": 6.99
   },
   "failures": {
-    "intertoys": 32,
-    "dracoon": 26,
-    "catchyourcards": 3,
-    "pocketgames": 32,
+    "intertoys": 33,
+    "dracoon": 27,
+    "catchyourcards": 4,
+    "pocketgames": 33,
     "spellenvariant": 0,
     "rarecards": 0,
     "optcg": 0,
-    "tf-robots": 1069,
+    "tf-robots": 1070,
     "speelkaartenwinkel": 0,
-    "gamemania": 1069,
+    "gamemania": 1070,
     "outpostbrussels": 0,
     "gamelootz": 0,
-    "aition": 0,
-    "cardgameshop": 11,
-    "tcgstore": 74,
+    "aition": 1,
+    "cardgameshop": 12,
+    "tcgstore": 75,
     "vinticards": 0,
     "maximus": 0,
     "tspelgeweld": 0,
-    "startspeler": 892,
+    "startspeler": 893,
     "tcg-ground": 0,
     "tcgreus": 0,
     "premiumcardsupply": 0
