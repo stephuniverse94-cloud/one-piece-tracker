@@ -1,6 +1,7 @@
 {
   "alerted": {
-    "rarecards|booster_pack|OP-18": 6.95
+    "rarecards|booster_pack|OP-18": 6.95,
+    "aition|double_pack|Vol. 3": 14.99
   },
   "sold_out": [
     "OPTCG",
@@ -197,25 +198,25 @@
     "booster_pack|OP-18": 6.95
   },
   "failures": {
-    "intertoys": 56,
-    "dracoon": 50,
-    "catchyourcards": 13,
-    "pocketgames": 56,
+    "intertoys": 57,
+    "dracoon": 51,
+    "catchyourcards": 14,
+    "pocketgames": 57,
     "spellenvariant": 0,
     "rarecards": 0,
     "optcg": 0,
-    "tf-robots": 1093,
+    "tf-robots": 1094,
     "speelkaartenwinkel": 0,
-    "gamemania": 1093,
+    "gamemania": 1094,
     "outpostbrussels": 0,
     "gamelootz": 0,
-    "aition": 1,
+    "aition": 0,
     "cardgameshop": 0,
-    "tcgstore": 98,
+    "tcgstore": 99,
     "vinticards": 0,
     "maximus": 0,
     "tspelgeweld": 0,
-    "startspeler": 916,
+    "startspeler": 917,
     "tcg-ground": 0,
     "tcgreus": 0,
     "premiumcardsupply": 0
